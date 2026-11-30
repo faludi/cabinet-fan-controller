@@ -60,7 +60,7 @@ def webpage():
             <meta charset="utf-8">
             <title>Cabinet Fan Controller</title>
             <meta name="viewport" content="width=device-width, initial-scale=1">
-            <meta http-equiv="refresh" content="30">
+            <meta http-equiv="refresh" content="60">
         </head>
         <body>
             <h1>Cabinet Fan Controller</h1>
